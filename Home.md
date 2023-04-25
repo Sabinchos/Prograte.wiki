@@ -52,7 +52,13 @@
 * ![image](https://user-images.githubusercontent.com/93658659/234246272-95725653-c67f-4e86-a430-a7011ca7523b.png) - перекидывает на страницу "Друзья"
 * ![image](https://user-images.githubusercontent.com/93658659/234246449-587563f5-aa33-4453-a1a0-ec740a08650b.png) - перекидывает на страницу "Сообщения"
 * ![image](https://user-images.githubusercontent.com/93658659/234246514-27a250b4-e15e-4c43-82b2-e806790b78e1.png) - перекидывает на страницу "Запросы"
-* ![image](https://user-images.githubusercontent.com/93658659/234246569-885b1753-646e-4ffa-a6f0-8a4ff62e6332.png) - перекидывает на страницу "Аккаунт"
+* ![image](https://user-images.githubusercontent.com/93658659/234246569-885b1753-646e-4ffa-a6f0-8a4ff62e6332.png) - перекидывает на страницу авторизации
+* ![image](https://user-images.githubusercontent.com/93658659/234248682-28ee9bea-994f-4112-8d6c-e0e395ace1a6.png) - 
+* ![image](https://user-images.githubusercontent.com/93658659/234248990-32ade041-2b5e-4e76-a105-a1780617f95f.png) -
+* ![image](https://user-images.githubusercontent.com/93658659/234249111-daf49c10-14f2-45a3-a63c-59fe1a971d7c.png) -
+* ![image](https://user-images.githubusercontent.com/93658659/234249254-ff090f6d-9cd9-4818-855f-e06f342db1ba.png) -
+* ![image](https://user-images.githubusercontent.com/93658659/234249372-3bd928bf-04dc-4634-99bb-c89097eefc31.png) -
+
 
 
 
