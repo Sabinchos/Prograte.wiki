@@ -46,13 +46,13 @@
 После автоизации, пользователь попадает на следующую страницу (рисунок 3).
 ![image](https://user-images.githubusercontent.com/93658659/234244154-455ac9ee-9856-48df-80a7-0c6f580dd3c4.png)
 Рисунок 3 - Страница ленты
-* ![image](https://user-images.githubusercontent.com/93658659/234244793-b3c8396b-1aee-4483-8020-d0c5a6c9c657.png) -
-* ![image](https://user-images.githubusercontent.com/93658659/234246163-d430bf2a-a025-4392-af77-57f8751be38d.png) -
-* ![image](https://user-images.githubusercontent.com/93658659/234246215-c855474f-2892-463f-956e-523bd8fe86c0.png) -
-* ![image](https://user-images.githubusercontent.com/93658659/234246272-95725653-c67f-4e86-a430-a7011ca7523b.png) - 
-* ![image](https://user-images.githubusercontent.com/93658659/234246449-587563f5-aa33-4453-a1a0-ec740a08650b.png) -
-* ![image](https://user-images.githubusercontent.com/93658659/234246514-27a250b4-e15e-4c43-82b2-e806790b78e1.png) -
-* ![image](https://user-images.githubusercontent.com/93658659/234246569-885b1753-646e-4ffa-a6f0-8a4ff62e6332.png) -
+* ![image](https://user-images.githubusercontent.com/93658659/234244793-b3c8396b-1aee-4483-8020-d0c5a6c9c657.png) - перекидывает на страницу "Аккаунт"
+* ![image](https://user-images.githubusercontent.com/93658659/234246163-d430bf2a-a025-4392-af77-57f8751be38d.png) - перекидывает на страницу "Поедлиться"
+* ![image](https://user-images.githubusercontent.com/93658659/234246215-c855474f-2892-463f-956e-523bd8fe86c0.png) - перекидывает на страницу "Лента"
+* ![image](https://user-images.githubusercontent.com/93658659/234246272-95725653-c67f-4e86-a430-a7011ca7523b.png) - перекидывает на страницу "Друзья"
+* ![image](https://user-images.githubusercontent.com/93658659/234246449-587563f5-aa33-4453-a1a0-ec740a08650b.png) - перекидывает на страницу "Сообщения"
+* ![image](https://user-images.githubusercontent.com/93658659/234246514-27a250b4-e15e-4c43-82b2-e806790b78e1.png) - перекидывает на страницу "Запросы"
+* ![image](https://user-images.githubusercontent.com/93658659/234246569-885b1753-646e-4ffa-a6f0-8a4ff62e6332.png) - перекидывает на страницу "Аккаунт"
 
 
 
