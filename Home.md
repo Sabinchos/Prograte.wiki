@@ -60,15 +60,34 @@
 * ![image](https://user-images.githubusercontent.com/93658659/234249372-3bd928bf-04dc-4634-99bb-c89097eefc31.png) - кнопка, поволяющаяя редактировать посст
 * ![image](https://user-images.githubusercontent.com/93658659/234250546-245b3b62-cf81-4167-b4fd-92191daa6601.png) - поле для поиска поста по названию
 * ![image](https://user-images.githubusercontent.com/93658659/234250729-001b99fc-a06d-4611-9384-0b3e2c48069f.png) - перекидывает на страницу "Лента"
-Страница 
-![image](https://user-images.githubusercontent.com/93658659/234251463-68968ad4-21fb-4a82-ac54-4b05dfe88d11.png)
-
-
-
-Страница "Запросы"
+Страница "Поделиться" показана на рисунке 4.
+![image](https://user-images.githubusercontent.com/93658659/234253573-882d5198-7617-4048-a668-d155d3cff747.png)
+Рисунок 4 - Страница постов
+* ![image](https://user-images.githubusercontent.com/93658659/234252881-499073df-2aac-4ac5-bcb0-9d097c5c5c6e.png) - кнопка, для выбора файла 
+* ![image](https://user-images.githubusercontent.com/93658659/234253892-a6c73d37-a562-408a-9842-99fb7c68015e.png) - поле, содержащее название поста
+* ![image](https://user-images.githubusercontent.com/93658659/234254007-1fb87b20-22f9-47ef-857c-ac74d6ac8625.png) - поле, содержащее текст поста
+* ![image](https://user-images.githubusercontent.com/93658659/234254269-cf8b6863-a475-4228-b41a-6fb1ab7d0afa.png) - кнопка для публикации поста
+На рисунке 5 показана страница "Аккаунт".
+![image](https://user-images.githubusercontent.com/93658659/234254485-3d01ee23-6297-4c03-a8be-369a62a3d719.png)
+Рисунок 5 - страница аккаунта
+* ![image](https://user-images.githubusercontent.com/93658659/234254615-6d7ad337-0029-44ef-b09c-72d4521177d2.png) - перекидывает на страницу постов пользователя
+* ![image](https://user-images.githubusercontent.com/93658659/234254679-f1456fe4-5d12-4378-86b4-9244b7f4508e.png) - кнопка, позволяющаяя редактировать имя пользователя/никнейм 
+* ![image](https://user-images.githubusercontent.com/93658659/234255314-adc72ffd-6fb3-452a-8acf-920befd6998f.png) - перекидывает на страницу авторизации
+Страница "Друзья" показана на рисунке 6.
+![image](https://user-images.githubusercontent.com/93658659/234255653-da1fcf35-0af3-43e2-99ad-d876dc9ebe3c.png)
+Рисунок 6 - Страница "Друзья"
+На странице друзей будут отображаться друзья пользователя.
+Страница "Сообщения" показана на рисунке 7.
+![image](https://user-images.githubusercontent.com/93658659/234256045-0253a0ed-0279-44a2-9c27-dae56b57d50d.png)
+Рисунок 7 - Страница "Сообщения"
+* ![image](https://user-images.githubusercontent.com/93658659/234256693-ed4c6bc9-562b-4010-ab15-162aea21d949.png) - кнопка, для создания чата
+Страница "Запросы" показана на рисунке 8.
 ![image](https://user-images.githubusercontent.com/93658659/234252129-084682d6-36c1-4af9-8096-81865fd39d8f.png)
-Рисунок 7 - Страница запросов
-при отправлении запроса в разделе Запросы появляется запрос. Запрос можно либо принять, либо отклонить.
+Рисунок 8 - Страница запросов
+При отправлении запроса в разделе "Запросы" появляется запрос. Запрос можно либо принять, либо отклонить.
+На рисунке 9 показана кнопка выхода.
+![image](https://user-images.githubusercontent.com/93658659/234256970-fb9df899-6d56-43bd-a354-fb66adcec6a4.png)
+Рисунок 9 - кнопка выхода
 # 4.Аварийные ситуации
 Возможны следующие аварийные ситуации:
 * Не заполнены обязательные поля для заполнения - для устранения данной ошибки необходимо заполнить данные поля.
